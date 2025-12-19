@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prachi portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ff4d5a;
+    }
+
+    section {
+      padding: 4rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .skill-box {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .portfolio-item {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .portfolio-item img {
+      width: 100%;
+      display: block;
+    }
+
+    .portfolio-item .info {
+      padding: 1rem;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 2rem;
+      background: #ff4d5a;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+    .other-works {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.work-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.work-box h4 {
+  margin-bottom: 0.5rem;
+}
+
+.work-box a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #ff4d5a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.work-box a:hover {
+  text-decoration: underline;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Prachi Sharma</h1>
+    <p>Designer & Visual Storyteller</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="section-title">
+      <h2>About Me</h2>
+      <p>Creative designer with a passion for clean and impactful visuals</p>
+    </div>
+    <div class="about">
+      <div>
+        <p>
+          I am a passionate and creative graphic design student with a strong interest in visual communication and digital design. I enjoy learning how design can be used to express ideas, emotions, and stories effectively. My primary areas of interest include branding, social media graphics, and layout design. As a student, I actively experiment with colors, typography, and composition to improve my creative skills. I enjoy exploring different design styles and understanding how they impact user perception. I am continuously learning new design tools and techniques to enhance my workflow. I believe that good design is not only visually attractive but also purposeful and meaningful. Through my academic and personal projects, I aim to create designs that communicate clearly and leave a lasting impression. I am open to feedback and always eager to improve my work. My goal is to gain real-world experience, collaborate with creative teams, and grow into a confident and skilled professional designer.
+        </p>
+      </div>
+      <img src="IMG_1026.JPEG" alt="Designer photo">
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-title">
+      <h2>Skills</h2>
+    </div>
+    <div class="skills">
+      <div class="skill-box">Canva</div>
+      <div class="skill-box">Capcut</div>
+      <div class="skill-box">AI prompts</div>
+      <div class="skill-box">Picsart</div>
+      <div class="skill-box">video editing</div>
+      <div class="skill-box">Adobe illustrator</div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="section-title">
+      <h2>Portfolio</h2>
+    </div>
+    <div class="portfolio">
+      <div class="portfolio-item">
+        <img src="IMG_9544.jpg" alt="Project 1">
+        <div class="info">
+          <h4>Brand Design</h4>
+          <p>Logo and brand identity project</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="Gothify logo with blood-red elements (1).png" alt="Project 2">
+        <div class="info">
+          <h4>logo for websites</h4>
+          <p>Custom logo design for various websites</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="c8c34ad7-aab3-4f3b-9713-6662b454744b.jpg" alt="Project 3">
+        <div class="info">
+          <h4>Poster Design</h4>
+          <p>Event poster and layout</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-title">
+      <h2>Contact</h2>
+    </div>
+    <div class="contact">
+      <p>Interested in working together?</p>
+      <a href="mailto:prachisharma3731@gmail.com">Email Me</a>
+    </div>
+  </section>
+  <section id="other-works">
+  <div class="section-title">
+    <h2>Other Works</h2>
+    <p>Websites and projects I’ve worked on</p>
+  </div>
+
+  <div class="other-works">
+    <div class="work-box">
+      <h4>Gothify</h4>
+      <p>Music streaming website with a goth aesthetic.</p>
+      <a href="https://github.com/prachi12x/GOTHIFY.git" target="_blank">
+        Visit Website
+      </a>
+    </div>
+
+
+  </div>
+</section>
+
+
+  <footer>
+    <p>© 2025 Prachi Sharma | Designer</p>
+  </footer>
+
+</body>
+</html>
